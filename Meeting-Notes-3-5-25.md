@@ -1,0 +1,24 @@
+[Recording ](https://drive.google.com/file/d/1_RJW5IFbpL2McwQy2ZafN7dQtSoc2d69/view?usp=drive_link)
+
+- Thomas will be at the ranch today
+    - plans on staying the night to get a lot of work in
+    - will wait on Zeynep for autotune
+    - charger ordered on alibaba with air shipping
+        - should arrive next week
+- Alperen has created Project Quiver Test doc
+    - Designation ID for different aircraft
+        - aircraft log book
+            - each aircraft can have log book where we can see any changes happening to the aircraft
+            - total flight hours
+            - failure logs
+            - will help us differentiating different flight environment
+- PR started for Julius’ PDB grant
+- Decentralized testing campaign
+    - regardless of one workshop we can make this work
+    - How will we have a lot of drones from a lot of contributors?
+        - does it fit with our central manufacturing ?
+    - we can offer Arrow tokens for people submitting flight logs
+- Engineering Report
+    - currently forked in Alperen’s repo
+        - Everyone can commit their changes to Alperen’s repo
+    - Spearhead report is only there as a reference
