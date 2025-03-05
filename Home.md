@@ -6,7 +6,7 @@ For the time being, this wiki will contain all of the meeting notes related to P
 
 
 <details>
-<summary><h4>March 4 2025</h4></summary>
+<summary><h2>March 4 2025</h2></summary>
 <br>
 
 
