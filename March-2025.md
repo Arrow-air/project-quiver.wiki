@@ -1,8 +1,8 @@
-## 3/3/25
+## Meeting 3/3/25
 
 [Recording ](https://drive.google.com/file/d/1eYY_Mb5VeAmTDj7v7HQI3wX-Y6YdmUvH/view?usp=drive_link)
 
-## 3/4/25
+## Meeting 3/4/25
 [Recording](https://drive.google.com/file/d/17zrH7KPFg1HjqttPQ4T4ZEPQ5iVH7z1J/view?usp=drive_link)
 
 - Thomas’ to do list
@@ -44,7 +44,7 @@
     
 - KBM structure overview at 58:00
 
-## 3/5/25
+## Meeting 3/5/25
 [Recording ](https://drive.google.com/file/d/1_RJW5IFbpL2McwQy2ZafN7dQtSoc2d69/view?usp=drive_link)
 
 - Thomas will be at the ranch today
@@ -70,7 +70,7 @@
         - Everyone can commit their changes to Alperen’s repo
     - Spearhead report is only there as a reference
 
-## 3/6/25
+## Meeting 3/6/25
 [Recording ](https://drive.google.com/file/d/1gRD6AJpJFwPfK2Zvj49RU39juFZ3NYCR/view?usp=drive_link)
 
 - Julius has re-submitted PR for Quiver PCB design
@@ -111,7 +111,7 @@
         - can have results ready by Tuesday the latest
     - Alperen will discuss with Julius the possibility of using Potato as PT2
 
-## 3/7/25
+## Meeting 3/7/25
 [Recording](https://drive.google.com/file/d/10H5gzFcYlLNShut2IOOhgT1Mq3L0pK3H/view?usp=drive_link)
 
 - Julius has been paid for PCB design
@@ -125,9 +125,11 @@
 - Erick needs to work on Manufacturing guide for wiring and harnessing
 - Ramy will finish FEA by Monday or Tuesday
 
-## 3/10/25
+## Meeting 3/10/25
 
-## 3/11/25
+[Recording ](https://drive.google.com/file/d/1_B3QnWxb1-LEkeU0DmWTEK0KIkszjju4/view?usp=drive_link)
+
+## Meeting 3/11/25
 [Recording](https://drive.google.com/file/d/150tr1n5r7puj4XMssw3BdfhHVqz_iq5K/view?usp=drive_link)
 
 - Linear FEA results appear misleading
