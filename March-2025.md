@@ -171,6 +171,11 @@
     - Will review all sections by Thursday and leave feedback
         - second draft will due by next Monday
 
+## Meeting 3/12/25
+
+[Recording ](https://drive.google.com/file/d/1DAI9N-lnDMVazxYHhUJw2MpSS037HVc6/view?usp=drive_link)
+
+
 ## Meeting 3/13/25
 
 [Recording ](https://drive.google.com/file/d/1ExNtDQYDcxkPZj_lyeyBeIX0wvcABPeq/view?usp=drive_link)
