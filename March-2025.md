@@ -170,3 +170,48 @@
         - Zeynep will be including stability analysis and her sections later
     - Will review all sections by Thursday and leave feedback
         - second draft will due by next Monday
+
+## Meeting 3/13/25
+
+[Recording ](https://drive.google.com/file/d/1ExNtDQYDcxkPZj_lyeyBeIX0wvcABPeq/view?usp=drive_link)
+
+- Thomas might fly today at the park in Marfa
+    - a few maintenance task need to be taken care of
+    - charger has arrived and charged one battery to 4.25
+        - will try charging multiple batteries at a later time
+    - Later today, approx in 5 hours
+    - If we don’t fly today we’ll fly on Sunday
+- Discussion on how to edit engineering report
+    - google doc
+    - Gitbook
+    - Suggestion is to read on github and leave the comment on the google drive
+    - Second draft will be final review and due by Thursday
+        - comments are due by Monday
+    - Report looks pretty good so far
+        - we can add another section for flight test
+    - No CFD conducted because performance wasn’t the highest priority
+        - PT2 and PT3 will have some for forward flight
+- Onshape FEA simulation
+    - issues with the symmetry of the aircraft
+        - might be because the simulation is still in progress
+        - design is using mirror feature for frame
+        - might be a workspace issue
+    - KBM will continue working on this and do an addtional iteration
+        - will be tested again in Fusion
+        - needs ideas and feedback
+            - should he close the top surface
+    - overall thoughts
+        - hard to print
+        - will be heavier and expensive to order
+        - the more we learn about the design, the less likely it seems we will build it
+        - if we can change the bottom of the frame to something more sturdy would be a good direction
+        - we should be seeing a safety factor of 4 on a static analysis
+- No pushback from team on using Potato as PT2 of Quiver
+- Troubleshooting GPIO
+    - unsure of a solution
+    - EMI might be causing some voltage spikes caused by ESC transients
+        - this would damage the PIxhawk pins
+    - Can we use anything on the telemetry air unit?
+    - We can manually plug in the cable to the 5V PWM line
+        - not very safe
+    - factory reset Pixhawk
