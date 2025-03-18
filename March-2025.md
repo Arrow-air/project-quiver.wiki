@@ -222,3 +222,71 @@
     - We can manually plug in the cable to the 5V PWM line
         - not very safe
     - factory reset Pixhawk
+
+## Meeting 3/17/25
+
+[Recording ](https://drive.google.com/file/d/1X8VyUTJMBrHzmsiPkxZOK-grzBN6hGbf/view?usp=drive_link)
+
+- Alperen found storage 40 minutes away from home
+    - will use for Feather components and other plates
+- Project Spearhead discussion
+    - [Discourse](https://dao.arrowair.com/t/project-spearhead-use-cases-market-potential-strategy/114)
+- Project Quiver Timeline
+    - We need to redefine our timeline
+        - adjust budget accordingly
+    - Potato can be delivered with documentation by the end of the month
+        - adapter PCB needed in order to have this design to work with Potoato if used for PT3
+    - embedded killswitch
+        - can create a separate PCB for battery connectr, fuse, and SSR
+            - have two bus bars that connect to other PCB
+    - Open Source structural components
+        - we will need to design OS foldable arms and landing gear joints
+            - can it be more affordable to use a 5 axis CNC than ordering these parts?
+                - Purchase part is $20
+                - Could get a quote from JLCPCB to see what the cost would be
+            - is 3D printing an option?
+                - Aluminum base is poorly designed
+    - custom battery packs
+        - not possible to be ready by the end of May
+        - unsure of Kevin’s deliverable and Julius’ time availability
+        - not enough information known about current battery
+            - unsure about endurance
+            - pretty heavy
+    - What are the changes that we want to see in PT3?
+        - we need to justify why we are building a PT3 or PT4
+        - Changes from potato to PT3?
+            - weight reductions, stronger than needed
+            - bottom plate aluminum can be thinner (2mm)
+    - Foldable landing gear
+        - should be easy to add with one connector
+
+## Meeting 3/18/25
+
+[Recording ](https://drive.google.com/file/d/1FMifZ2S_Yt75pt8_xu2NYsuyNJy2u0Mm/view?usp=drive_link)
+
+- Thomas will add diode to Pixhawk GPIO pin going to Arduino
+    - weather will be calmer after Thursday so we may have some test flights
+- Quiver timeline
+    - [Spreadsheet](https://docs.google.com/spreadsheets/d/1t-GBQk69kEE0CEsSkVinIXmnXHUMR59lJ7NfzeQ919M/edit?gid=1709744959#gid=1709744959)
+    - PT3 design freeze by end of May
+        - we will do a lot of testing in April
+            - hoping for 20 hours of test data from PT1 and PT2
+        - PT2 design docs will be done by end of week
+    - PT4 objective
+        - goal is to get close to production model
+            - heavy feedback from testing campaign
+        - ready for customers but will be modified based on our testing
+        - living prototype and we won’t have a design freeze until we feel ready
+            - DJI level design
+            - “Can’t trust what customers say, trust what they do and spend their money on”
+    - Maintenance guide
+        - we will need to do some life cycle testing for ESCs and motors
+    - additional access panels in the cockpit
+        - can make maintenance easier
+        - will have to finalize airframe design with improved accessibility
+    - Design for manufacturing (DFM)
+        - figure out supply chains and get ready for production
+    - End of October the final product will be ready
+    - Thomas will start forum post to get specs for testing campaign software
+    - Decentralized test campaign will not be included in budget
+        - will be a separate economic analysis with token incentives
