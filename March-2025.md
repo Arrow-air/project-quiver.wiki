@@ -290,3 +290,17 @@
     - Thomas will start forum post to get specs for testing campaign software
     - Decentralized test campaign will not be included in budget
         - will be a separate economic analysis with token incentives
+
+## Meeting 3/19/25
+
+[Recording ](https://drive.google.com/file/d/1ptzPWRpczGa_ofmE35kjnZ4nA76Yoojc/view?usp=drive_link)
+
+- Thursday through Sunday will be perfect for test flights
+    - Thomas is planning on being at the ranch
+- Diode installed on line between Pixhawk and PWM 2 for PCB
+- Engineering Report
+    - second draft is due tomorrow
+    - Erick will add comments in later today
+- Kevin is still working on an update for the custom BMS
+    - can be made compatible with 14s with some modifications
+- Julius plans to fly Potato in April
