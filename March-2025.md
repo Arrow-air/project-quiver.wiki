@@ -304,3 +304,44 @@
 - Kevin is still working on an update for the custom BMS
     - can be made compatible with 14s with some modifications
 - Julius plans to fly Potato in April
+
+## Meeting 3/24/25
+
+[Recording ](https://drive.google.com/file/d/1lezVfRzzfW_CHBSbZE-yJUPkOOUKEcJm/view?usp=drive_link)
+
+- Thomas placing mouser order for remaining Quiver PCB components
+- Thomas and Kellan completed a lot of testing this weekend
+    - a lot of waypoint missions were completed
+    - successfully dropped peanuts
+        - needed to add a  one second pause at each waypoint
+    - Issues
+        - losing altitudes while doing maneuvers
+            - during position hold mode (while braking) and waypoint
+        - braking is slower than desired
+        - ground resonance
+            - might be due to landing gear
+        - Zeynep will review logs
+- Stability analysis grant
+    - need to submit stability analysis information note
+- Zeynep will add missing section to the engineering report
+- 2nd draft of engineering report due by Thursday
+- Project Quiver proposal will be live in 23 hours
+    - will meet throughout the week to determine people that will be on the team
+- Julius working on documentation for Potato this week
+    - pending approval from GBC
+    - will also prepare video explaining the build
+- 3D printed cockpit
+    - KBM was AFK
+- Battery updates to quiver
+    - want to be able to push back further
+- Adding a second downward facing camera
+    - can plug into SIYI receiver
+    - place underneath brush bullet?
+    - would need to modify existing attachment interfaces
+        - use ethernet
+            - 4 pins for comms
+- add new sensor for softer automated landings
+    - can use lidar
+    - hard to judge performance based on Julius’ flight
+        - more insights after testing in April
+- Thomas will be at the ranch Wednesday morning for more test flights
