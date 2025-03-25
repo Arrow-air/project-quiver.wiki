@@ -345,3 +345,38 @@
     - hard to judge performance based on Julius’ flight
         - more insights after testing in April
 - Thomas will be at the ranch Wednesday morning for more test flights
+
+## Meeting 3/25/25
+
+[Recording](https://drive.google.com/file/d/1aYPfL9ThMR7bu87Ju5wrnK9QqgiyWXb8/view?usp=drive_link)
+
+- Modified document for Quiver created based on Feather
+    - tracking responsibilities in the team and things that contributors have worked on
+    - [Contract Template](https://docs.google.com/document/d/1iQ_rvHpTrIaF-Gj9j-dtAtoxr1HGnQhBguZCjFfzKP0/edit?tab=t.0#heading=h.aczyuw2yex2w)
+    - Will have calls Thursday - Saturday to review responses
+- PT3 cockpit modification
+    - based on FEA results
+        - the edges on the lower part were not strong enough and the motor arm connectors were too strong
+        - add support to the edges of the lower compartment
+    - KBM will work on it ASAP
+        - re-run FEA and then create info note on the process
+            - what worked and what didn’t worked
+        - we can reassess after the results
+    - Suggestion to separate into multiple parts
+        - shouldn’t matter because FEA is failing at the moment
+    - Still no set PT3 concept
+        - we can compare different filaments once we decide on structure
+- Flight Mechanics
+    - section added to the engineering report
+    - Alperen has merged the section
+    - Zeynep will upload the information note today
+        - grant will be closed and paid
+- Propeller swap
+    - should we switch to KDE or some other carbon fiber props
+        - KDE bigger with a different pitch
+        - issue with not enough RPM produced at a certain torque
+        - could the motor get over heated due to being pushed too hard
+        - use eCalc for research
+    - will need to conduct a bench test to see the effects
+    - we have motor data and prop data that we could try trusting
+    - Deeper discussion to happen on Thursday
