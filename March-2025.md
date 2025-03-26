@@ -380,3 +380,30 @@
     - will need to conduct a bench test to see the effects
     - we have motor data and prop data that we could try trusting
     - Deeper discussion to happen on Thursday
+
+## Meeting 3/26/25
+
+[Recording](https://drive.google.com/file/d/1uE26fUx6mo8_onhnL_Xih2bGWUVhQvIB/view?usp=drive_link)
+
+- FEA running for updated structure
+    - still unsure of how to separate and print in parts
+    - real time FEA speeds up design process
+- Thomas and Ben are at the ranch
+    - will conduct some test flights
+        - endurance test
+    - flight demonstration with final PID tunings to get Zeynep’s opinion
+        - agility
+        - braking problem
+- Review thoughts on attachment interface
+    - different connector
+    - higher voltage
+        - allows attachment to determine voltage required with their own voltage regulator
+    - 4 pin ethernet
+        - can stream from different cameras on this bus
+    - 2 pin CAN
+    - 2 pin 54V and GND
+    
+    
+![image](https://github.com/user-attachments/assets/77604387-a6b1-49e1-8779-1f42d58ebde0)
+
+    
