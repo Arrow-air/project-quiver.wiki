@@ -407,3 +407,58 @@
 ![image](https://github.com/user-attachments/assets/77604387-a6b1-49e1-8779-1f42d58ebde0)
 
     
+## Meeting 3/27/25
+
+[Recording](https://drive.google.com/file/d/1R6GyUzXhNywqN2IFvTrQ81jjhSwJSwTg/view?usp=drive_link)
+
+- RJX order will arrive 5-10 days after shipment
+- Need everyone to submit their application for the new project system
+- PT 1.5
+    - will replace with new “PT2 PCB”
+    - redesigned enclosure to accommodate battery placement
+    - hopeful to flying in the next couple of weeks
+    - goal is to still get 20 hours of test flights between PT1 & PT2
+- PT2 documentation
+    - engineering report finished
+    - working on assembly instructions and other files mentioned
+- Goals for April
+    - we will create task around that
+    - we should all plan what we want to discuss for the working sessions
+        - we want to do a better job compared to what we have done in the past
+- Propeller replacement discussion  (start of recording)
+    - heavier and made of plastic
+    - Hobby wing propellers are 24 x 8
+        - overall weight:
+        - propeller with couple: 104g
+    - [KDE 24.5 x 8.1](https://www.kdedirect.com/collections/multi-rotor-propeller-blades/products/kde-cf245-dp)
+        - 70g @ $255 per pair (4 blades total)
+    - [MAD Motor 24.2 x 7.9](https://mad-motor.com/products/fluxer-carbon-fiber-folding-propeller-242x79-inch?VariantsId=10173)
+        - 93g @ $279 per pair
+        - price might be lower if we reach out to them directly
+        - Julius will reach out to them and get more performance data
+            - will order and test out after project approval in April
+    - [T-Motor 24.2 x 7.9](https://store.tmotor.com/product/folding-carbon-fiber-24_2x7_9-prop.html)
+        - $283 per pair
+        - fits the propeller hub of the motors we have
+    - We can use the hobbywing hub if the propeller hubs don’t match our motors
+    - Can our motors spin the KDE propellers because they may be short on torque
+        - shorter propellers might be too inefficient
+    - using current data and calculate the power data
+    - alternatively we can modify our test bench
+        - test bench might be too big for this setup
+        - we would have to either extend stand with a beam (1m)
+        - might be better designing a new test bench
+- Oscilloscope
+    - unsure if it is worthwhile
+        - would’ve given us a definitive answer on if there was any transient effects on the PDB
+    - [Alex’s Pick](https://www.picotech.com/oscilloscope/2000/picoscope-2000-overview)
+        - affordable, lots of features, and portable
+    - [KBM’s Pick](https://www.keysight.com/us/en/product/DSOX1202G/oscilloscope-70-100-200-mhz-2-analog-channels-waveform-generator.html)
+    - we will hold off on buying one for now
+        - will purchase next time we mention one
+- SkyRC PC3000 charger issue
+    - maybe we should try doing a firmware update
+    - we select LiHV mode but cells will not go over 4.25 when charging
+    - KBM believes we may have a wrong setting
+    - English manual shows up on Chinese website as well
+- Reminder to submit application for Project Quiver
