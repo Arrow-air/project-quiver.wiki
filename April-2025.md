@@ -5,12 +5,14 @@
 
 ## Meeting 4/2/25
 
+[Recording](https://drive.google.com/file/d/15K3Xt_08aZT8-dsvfnbi6ZrHKufkGJI8/view?usp=drive_link)
+
 - [Member list with pay and expertise](https://docs.google.com/spreadsheets/d/1rahKrv335tg0zjZEHVhY_dcbvcwGZ1spZiP5NE7kokw/edit?gid=0#gid=0)
     - is there any areas that we are missing for expertise?
         - we’re good for now
     - everyone needs to push each other now because there needs to be a lot of discussion
         - not necessarily blame each other for problems that come up but it will make it easier to identify who is responsible for what
-- KBM has offered to build a small CNC machine once he moves
+- KBM has offered to MAYBE build a small CNC machine once he moves
 - Thomas is at the ranch today doing disassembly
     - prepping for new PCB and motor beams
 - Review Github Projects and PT2 Design files
